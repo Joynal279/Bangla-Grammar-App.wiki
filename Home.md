@@ -42,7 +42,11 @@ _**override func viewDidDisappear(_ animated: Bool) {**_
 
 ![Screenshot 2020-03-31 at 7 41 01 PM](https://user-images.githubusercontent.com/44470728/78035194-93c40680-738a-11ea-82de-8311ebc0c8ef.png)
 
-this is the leaderboard page
+### Fig: 1.4
+* This is the leaderboard
+* After completing the quiz ,this leaderboard will be visible
+* This leaderboard show the total question, total correct question and score
+* From this leaderboard you will be able to move home page and you would be able retry the quiz again.
 
 ![Screenshot 2020-03-31 at 7 39 28 PM](https://user-images.githubusercontent.com/44470728/78035262-adfde480-738a-11ea-8560-9ce2e18d7c84.png)
 
