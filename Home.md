@@ -50,12 +50,19 @@ _**override func viewDidDisappear(_ animated: Bool) {**_
 
 ![Screenshot 2020-03-31 at 7 39 28 PM](https://user-images.githubusercontent.com/44470728/78035262-adfde480-738a-11ea-8560-9ce2e18d7c84.png)
 
-this is the sign in page
+### Fig: 1.5
+* This is the Signin page
+* If you sign in than you will be able to given quiz test.
+* For Signin page i used Firebase Authenticaion
 
 ![Screenshot 2020-03-31 at 7 39 37 PM](https://user-images.githubusercontent.com/44470728/78035336-cbcb4980-738a-11ea-9388-0021e82995c9.png)
 
-this is the signup page
+### Fig: 1.6
+* This is Signup page.
+* For Signup i used Firebase Authentication.
 
 ![Screenshot 2020-03-31 at 7 39 56 PM](https://user-images.githubusercontent.com/44470728/78035481-fb7a5180-738a-11ea-875b-3535fa2cddb5.png)
 
-Alert option for signout
+Fig: 1.7
+* This is the alert part option
+* If you clicked yes than you would be exit otherwise not.
