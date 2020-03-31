@@ -30,7 +30,14 @@ _**override func viewDidDisappear(_ animated: Bool) {**_
 
 ![Screenshot 2020-03-31 at 7 40 38 PM](https://user-images.githubusercontent.com/44470728/78035026-5a8b9680-738a-11ea-8882-03125f0e7924.png)
 
-this is the quiz page
+### Fig: 1.3
+* This is the quiz part page
+* Here show the 4 option for every individual question and the options show randomly
+* And also use hints, skip button
+* When user clicked the tableView row cell than the content data pass the quiz part page and show the all question under the contents and also show the four option of every individual question of grammer
+* For pass content data i used userdefaults way
+* Putting the question and option, i used array
+* For matching contents data with question part, i used switch catch and for loop.
 
 ![Screenshot 2020-03-31 at 7 41 01 PM](https://user-images.githubusercontent.com/44470728/78035194-93c40680-738a-11ea-82de-8311ebc0c8ef.png)
 
