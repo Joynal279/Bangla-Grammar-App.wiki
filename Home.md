@@ -38,6 +38,7 @@ _**override func viewDidDisappear(_ animated: Bool) {**_
 * For pass content data i used userdefaults way
 * Putting the question and option, i used array
 * For matching contents data with question part, i used switch catch and for loop.
+* I used sound system. If user press wrong answer than the system provide wrong sound and also if the user press correct answer the system provide right sound.
 
 ![Screenshot 2020-03-31 at 7 41 01 PM](https://user-images.githubusercontent.com/44470728/78035194-93c40680-738a-11ea-82de-8311ebc0c8ef.png)
 
