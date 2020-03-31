@@ -23,7 +23,7 @@ _**override func viewDidDisappear(_ animated: Bool) {**_
 ![Screenshot 2020-03-31 at 7 40 14 PM](https://user-images.githubusercontent.com/44470728/78039824-68dcb100-7390-11ea-94aa-dcb19119ad72.png)
 
 ### Fig: 1.2
-This is the Content page of Bangla Grammer App
+* This is the Content page of Bangla Grammer App
 * I used here tableView for visible the content of Bangla Grammer
 * I used array for put the content data
 
