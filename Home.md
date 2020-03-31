@@ -8,15 +8,15 @@
 * When we click login button, it will be show login page and if we click exit button, it would be exit from app
 * If we click start button than it will go next page and show quiz contents 
 * For hidden navigation bar in the home page i used...  
-override func viewWillAppear(_ animated: Bool) {
-        super.viewWillAppear(animated)
-        navigationController?.setNavigationBarHidden(true, animated: false)
-    }
+_**override func viewWillAppear(_ animated: Bool) {**_
+         _**super.viewWillAppear(animated)**_
+         _**navigationController?.setNavigationBarHidden(true, animated: false)**_
+     _**}**_
 * For showing the navigation bar in the next page i used....   
-    override func viewDidDisappear(_ animated: Bool) {
-        super.viewDidDisappear(animated)
-        navigationController?.setNavigationBarHidden(false, animated: true)
-    }
+_**override func viewDidDisappear(_ animated: Bool) {**_
+        _**super.viewDidDisappear(animated)**_
+        _**navigationController?.setNavigationBarHidden(false, animated: true)**_
+    _**}**_
 
 ![Screenshot 2020-03-31 at 7 40 14 PM](https://user-images.githubusercontent.com/44470728/78039824-68dcb100-7390-11ea-94aa-dcb19119ad72.png)
 
